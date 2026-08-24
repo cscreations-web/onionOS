@@ -1,2 +1,2 @@
 # onionOS
-OnionOS was created because zortaxOS featured a very outdated design and terminal-style interface, and primarily supported older drivers. This version has higher system requirements than zortaxOS.
+OnionOS was created because zortaxOS featured an outdated design, a terminal-style interface, and support for mostly legacy drivers. This version has higher system requirements than zortaxOS, yet it runs on newer devices! (Note: It still requires Legacy BIOS; UEFI booting results in a Blue Screen of Death or a kernel panic.) However, installing it on your own device is not recommended—and I do not advise doing so! Sticking with Windows 11 or macOS is strongly recommended. If you encounter any errors, you can find us at () or contact us via email at ().
